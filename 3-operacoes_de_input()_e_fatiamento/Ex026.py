@@ -1,0 +1,7 @@
+print('Digite uma frase e o sistema verificará:\n1) Quantas letras "a" ela possui\n2) Em qual posição ela aparece pela primeira vez\n3) Posição da última ocorrência')
+algo = input('Frase: ').strip().lower()
+al = algo.replace(' ', '')
+soma = al.count('a')
+print('1) Há {} letras "a" na frase'.format(soma))
+print('2) A primeira letra "a" é encontrada no caractere de número {}'.format(al.find('a') + 1))
+print('3) A última ocorrência da letra "a" é no caractere número {}'.format(al.rfind('a') + 1))

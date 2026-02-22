@@ -1,0 +1,2 @@
+numero = int(input('Digite um número qualquer para ver seu sucessor e seu antecessor: '))
+print('O número digitado foi {}\nSeu sucessor é {}\nSeu antecessor é {}'.format(numero, numero + 1, numero - 1))

@@ -1,0 +1,7 @@
+nome = input('Digite seu nome e sobrenome para que o sistema mostre algumas informações sobre ele: ')
+nomef = nome.title()
+print('Em maiúsculas, se escreve: {}'.format(nome.upper()))
+print('Em minúsculas, se escreve: {}'.format(nome.lower()))
+nom = nome.split()
+print('O número de letras do nome {} é {}'.format(nomef, len(''.join(nom))))
+print('O primeiro nome de {} tem {} letras!'.format(nomef, len(nom[0])))
